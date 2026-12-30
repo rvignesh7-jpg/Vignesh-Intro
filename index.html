@@ -3,19 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sabari Vignesh // Dual OS Portfolio</title>
+  <title>Sabari Vignesh | Iron Man & Doctor Doom Dossier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg-color: #0d1117;
-      --surface-color: #161b22;
-      --arc-blue: #00e5ff;
-      --repulsor-red: #ff1744;
-      --doom-green: #00e676;
-      --doom-gold: #ffc400;
-      --text-main: #f0f6fc;
-      --glow-blue: rgba(0, 229, 255, 0.5);
-      --glow-red: rgba(255, 23, 68, 0.5);
-      --glow-green: rgba(0, 230, 118, 0.5);
+      --bg-dark: #09060a;
+      --iron-red: #dc2626;
+      --iron-red-deep: #450a0a;
+      --iron-gold: #f59e0b;
+      --arc-cyan: #22d3ee;
+      --doom-green: #10b981;
+      --doom-emerald: #064e3b;
+      --doom-silver: #cbd5e1;
+      --text-main: #f8fafc;
+      --text-muted: #cbd5e1;
+      --card-iron: rgba(28, 10, 14, 0.84);
+      --card-doom: rgba(8, 26, 21, 0.86);
+      --card-ai: rgba(7, 20, 32, 0.86);
     }
 
     * {
@@ -24,242 +30,53 @@
       padding: 0;
     }
 
-    body {
-      background-color: var(--bg-color);
-      color: var(--text-main);
-      font-family: 'Segoe UI', monospace, sans-serif;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: flex-start;
-      padding: 20px;
+    html {
+      scroll-behavior: smooth;
     }
 
-    /* Split HUD Header */
-    header {
+    body {
+      background: var(--bg-dark);
+      color: var(--text-main);
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .hud-font {
+      font-family: "Orbitron", sans-serif;
+      letter-spacing: 0.04em;
+    }
+
+    /* Fixed Navbar */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
       width: 100%;
-      max-width: 1000px;
+      z-index: 1000;
+      background: rgba(9, 6, 10, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(245, 158, 11, 0.35);
+      padding: 0.9rem 5%;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-bottom: 2px solid #30363d;
-      padding-bottom: 15px;
-      margin-bottom: 40px;
-    }
-
-    .brand-title {
-      font-size: 1.25rem;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      font-weight: bold;
-    }
-
-    .brand-left { color: var(--arc-blue); }
-    .brand-right { color: var(--doom-green); }
-
-    /* Dual Character Arena */
-    .arena {
-      display: flex;
-      gap: 50px;
-      margin-bottom: 40px;
       flex-wrap: wrap;
-      justify-content: center;
+      gap: 0.75rem;
     }
 
-    .character-side {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      cursor: pointer;
-      padding: 20px;
-      border-radius: 8px;
-      transition: all 0.3s;
-      border: 1px solid transparent;
-      width: 320px;
-    }
-
-    .character-side:hover {
-      background: var(--surface-color);
-      border-color: #30363d;
-    }
-
-    .ironman-side:hover {
-      border-color: var(--arc-blue);
-      box-shadow: 0 0 25px var(--glow-blue);
-    }
-
-    .doom-side:hover {
-      border-color: var(--doom-green);
-      box-shadow: 0 0 25px var(--glow-green);
-    }
-
-    .avatar-circle {
-      width: 150px;
-      height: 150px;
-      border-radius: 50%;
+    .brand {
+      font-family: "Orbitron", sans-serif;
+      font-weight: 900;
+      font-size: 1.05rem;
+      text-decoration: none;
+      color: #fff;
       display: flex;
       align-items: center;
-      justify-content: center;
-      font-size: 1.5rem;
-      font-weight: bold;
-      letter-spacing: 2px;
-      margin-bottom: 20px;
-      position: relative;
+      gap: 0.5rem;
     }
 
-    .iron-avatar {
-      border: 2px solid var(--arc-blue);
-      background: radial-gradient(circle, #00e5ff 0%, #1565c0 100%);
-      box-shadow: 0 0 20px var(--glow-blue);
-    }
+    .brand .iron-txt { color: var(--iron-gold); }
+    .brand .doom-txt { color: var(--doom-green); }
 
-    .doom-avatar {
-      border: 2px solid var(--doom-green);
-      background: radial-gradient(circle, #00e676 0%, #1b5e20 100%);
-      box-shadow: 0 0 20px var(--glow-green);
-    }
-
-    /* Info Display Panels */
-    .info-panel {
-      width: 100%;
-      max-width: 800px;
-      background: var(--surface-color);
-      border-radius: 6px;
-      padding: 30px;
-      display: none;
-      box-shadow: 0 0 30px rgba(0,0,0,0.5);
-      border: 1px solid #30363d;
-    }
-
-    .info-panel.active {
-      display: block;
-      animation: fadeIn 0.4s;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(10px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    .panel-header {
-      font-size: 1.5rem;
-      margin-bottom: 15px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid #30363d;
-      font-weight: bold;
-    }
-
-    .iron-header { color: var(--arc-blue); border-color: var(--arc-blue); }
-    .doom-header { color: var(--doom-green); border-color: var(--doom-green); }
-
-    .content-block {
-      margin-bottom: 20px;
-    }
-
-    .content-subtitle {
-      font-size: 1rem;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      margin-bottom: 5px;
-      color: #8b949e;
-    }
-
-    .content-text {
-      font-size: 1rem;
-      line-height: 1.6;
-      color: #c9d1d9;
-    }
-
-    .action-btn {
-      margin-top: 10px;
-      padding: 10px 20px;
-      background: transparent;
-      border: 1px solid var(--arc-blue);
-      color: var(--arc-blue);
-      cursor: pointer;
-      border-radius: 4px;
-      transition: all 0.2s;
-    }
-
-    .action-btn:hover {
-      background: var(--arc-blue);
-      color: #000;
-    }
-  </style>
-</head>
-<body>
-
-  <header>
-    <div class="brand-title">
-      <span class="brand-left">SABARI VIGNESH</span> // <span class="brand-right">DOSSIER</span>
-    </div>
-  </header>
-
-  <div class="arena">
-    <div class="character-side ironman-side" onclick="showPanel('ironman')">
-      <div class="avatar-circle iron-avatar">MARK-I OS</div>
-      <h3>Management & AI</h3>
-      <p style="font-size: 0.8rem; color: #8b949e;">Click to access Leadership & AI Projects</p>
-    </div>
-
-    <div class="character-side doom-side" onclick="showPanel('doom')">
-      <div class="avatar-circle doom-avatar">LATVERIA OS</div>
-      <h3>Marketing & Growth</h3>
-      <p style="font-size: 0.8rem; color: #8b949e;">Click to access Digital Marketing & Sales</p>
-    </div>
-  </div>
-
-  <div id="ironman-panel" class="info-panel active">
-    <div class="panel-header iron-header">MARK-I SYSTEM: LEADERSHIP & AI AGENTS</div>
-    
-    <div class="content-block">
-      <div class="content-subtitle">Current Leadership Role</div>
-      <div class="content-text">Team Lead at My Caampus managing a 15-member team covering sales, marketing, social media, and accounts.</div>
-    </div>
-
-    <div class="content-block">
-      <div class="content-subtitle">AI Agent Development</div>
-      <div class="content-text">Independently created Jarvis, a personal AI agent and chatbot designed to handle voice-command workflows and boost operational productivity.</div>
-    </div>
-
-    <div class="content-block">
-      <div class="content-subtitle">Academic Foundation</div>
-      <div class="content-text">MBA in Business Analytics, combining structured management principles with modern tech execution.</div>
-    </div>
-  </div>
-
-  <div id="doom-panel" class="info-panel">
-    <div class="panel-header doom-header">LATVERIA SYSTEM: MARKETING & DOMINATION</div>
-    
-    <div class="content-block">
-      <div class="content-subtitle">Digital Marketing & Growth</div>
-      <div class="content-text">Specialized in Ads, SEO, and Social Media Strategy to drive targeted traffic, scale campaigns, and build dominant brand presence.</div>
-    </div>
-
-    <div class="content-block">
-      <div class="content-subtitle">Sales Track Record</div>
-      <div class="content-text">Proven track record in high-impact sales (e.g., Sunstone), achieving top employee performance through strategic communication and lead conversion.</div>
-    </div>
-
-    <div class="content-block">
-      <div class="content-subtitle">Content & Seminars</div>
-      <div class="content-text">Conducting Industry 5.0 and AI career guidance seminars across Tamil Nadu alongside active digital content creation.</div>
-    </div>
-  </div>
-
-  <script>
-    function showPanel(type) {
-      document.getElementById('ironman-panel').classList.remove('active');
-      document.getElementById('doom-panel').classList.remove('active');
-      
-      if (type === 'ironman') {
-        document.getElementById('ironman-panel').classList.add('active');
-      } else {
-        document.getElementById('doom-panel').classList.add('active');
-      }
-    }
-  </script>
-
-</body>
-</html>
+    .nav
