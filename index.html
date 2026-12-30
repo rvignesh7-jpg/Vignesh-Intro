@@ -300,8 +300,9 @@
 
     .caption-iron { color: var(--iron-gold); border-top: 1px solid var(--iron-red); }
     .caption-doom { color: var(--doom-green); border-top: 1px solid var(--doom-green); }
+    .caption-ai { color: var(--arc-cyan); border-top: 1px solid var(--arc-cyan); }
 
-    /* Arc Reactor Avatar */
+    /* Arc Reactor Profile Photo */
     .hud-avatar-box {
       display: flex;
       flex-direction: column;
@@ -310,14 +311,12 @@
     }
 
     .arc-ring {
-      width: 184px;
-      height: 184px;
+      width: 196px;
+      height: 196px;
       border-radius: 50%;
       border: 3px solid var(--arc-cyan);
       box-shadow: 0 0 32px rgba(34, 211, 238, 0.65), inset 0 0 28px rgba(245, 158, 11, 0.45);
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      overflow: hidden;
       background: radial-gradient(circle, rgba(34, 211, 238, 0.22), rgba(220, 38, 38, 0.25));
       cursor: pointer;
       transition: transform 0.25s ease, box-shadow 0.25s ease;
@@ -328,12 +327,12 @@
       box-shadow: 0 0 52px rgba(34, 211, 238, 0.95), inset 0 0 34px rgba(245, 158, 11, 0.7);
     }
 
-    .arc-ring span {
-      font-family: "Orbitron", sans-serif;
-      font-size: 2.6rem;
-      font-weight: 900;
-      color: #fff;
-      text-shadow: 0 0 18px var(--arc-cyan);
+    .arc-ring img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 82%;
+      display: block;
     }
 
     .info-list {
@@ -486,13 +485,31 @@
       color: #e2e8f0;
     }
 
+    /* Footer with Ending Image */
     footer {
       text-align: center;
-      padding: 2.5rem 5%;
+      padding: 3rem 5% 2.5rem;
       background: #05070a;
       border-top: 1px solid rgba(34, 211, 238, 0.3);
       position: relative;
       z-index: 2;
+    }
+
+    .footer-banner {
+      max-width: 1080px;
+      margin: 0 auto 1.5rem;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(34, 211, 238, 0.4);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.65);
+    }
+
+    .footer-banner img {
+      width: 100%;
+      max-height: 300px;
+      object-fit: cover;
+      object-position: center;
+      display: block;
     }
 
     .footer-arc {
@@ -550,7 +567,7 @@
           <h1 class="section-title iron-glow">Sabari Vignesh R</h1>
           <ul class="info-list">
             <li><strong>Role:</strong> Marketing Head and Team Lead at My Caampus</li>
-            <li><strong>Location:</strong> Selaiyur, Chennai, Tamil Nadu, India</li>
+            <li><strong>Location:</strong> Chennai, Tamil Nadu, India</li>
             <li><strong>Contact:</strong> svigneshcr777@gmail.com</li>
             <li><strong>Portfolio:</strong> Marketing Portfolio (in progress)</li>
           </ul>
@@ -567,7 +584,7 @@
 
         <div class="hud-avatar-box">
           <div class="arc-ring" onclick="toggleReadout('arc-status')" title="Click Arc Reactor">
-            <span>SVR</span>
+            <img src="profile.jpg" alt="Sabari Vignesh R" />
           </div>
           <button class="blast-btn blast-iron" onclick="toggleReadout('arc-status')">
             ⚡ Click: Activate Arc HUD
@@ -748,10 +765,15 @@
     </div>
   </section>
 
-  <!-- AI SYSTEM SECTION -->
+  <!-- AI SYSTEM SECTION (LAST PAGE) -->
   <section id="ai-system" class="section-block">
     <div class="page-inner">
       <h2 class="section-title ai-glow">The J.A.R.V.I.S. AI System</h2>
+
+      <div class="theme-img-card">
+        <img src="https://i.pinimg.com/736x/03/12/c8/0312c81572a0f0236192f6801041959a.jpg" alt="J.A.R.V.I.S. AI System Visual" />
+        <div class="img-caption caption-ai">// J.A.R.V.I.S. COMMAND SYSTEM — ACTIVE</div>
+      </div>
 
       <div class="panel panel-ai">
         <h3 class="ai-heading">System Overview</h3>
@@ -799,7 +821,11 @@
     </div>
   </section>
 
+  <!-- PAGE ENDING -->
   <footer>
+    <div class="footer-banner">
+      <img src="https://i.pinimg.com/736x/fa/74/88/fa7488be4bc150eaa7347381734dce81.jpg" alt="Portfolio Ending Banner" />
+    </div>
     <div class="footer-arc">ARC</div>
     <p class="hud-font" style="font-size: 0.85rem; color: var(--text-muted);">
       © 2026 SABARI VIGNESH R // ALL SYSTEMS OPERATIONAL
