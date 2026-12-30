@@ -189,6 +189,24 @@
       background: linear-gradient(180deg, rgba(7, 19, 30, 0.78) 0%, rgba(6, 9, 14, 0.84) 100%);
     }
 
+    /* Top Hero Profile Banner */
+    .hero-banner {
+      width: 100%;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(34, 211, 238, 0.5);
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.7), 0 0 28px rgba(220, 38, 38, 0.25);
+      margin-bottom: 2rem;
+    }
+
+    .hero-banner img {
+      width: 100%;
+      max-height: 360px;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
     /* Titles */
     .section-title {
       font-size: clamp(2rem, 4.2vw, 2.9rem);
@@ -302,7 +320,7 @@
     .caption-doom { color: var(--doom-green); border-top: 1px solid var(--doom-green); }
     .caption-ai { color: var(--arc-cyan); border-top: 1px solid var(--arc-cyan); }
 
-    /* Arc Reactor Profile Photo */
+    /* Arc Reactor Avatar */
     .hud-avatar-box {
       display: flex;
       flex-direction: column;
@@ -311,12 +329,14 @@
     }
 
     .arc-ring {
-      width: 196px;
-      height: 196px;
+      width: 184px;
+      height: 184px;
       border-radius: 50%;
       border: 3px solid var(--arc-cyan);
       box-shadow: 0 0 32px rgba(34, 211, 238, 0.65), inset 0 0 28px rgba(245, 158, 11, 0.45);
-      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       background: radial-gradient(circle, rgba(34, 211, 238, 0.22), rgba(220, 38, 38, 0.25));
       cursor: pointer;
       transition: transform 0.25s ease, box-shadow 0.25s ease;
@@ -327,12 +347,12 @@
       box-shadow: 0 0 52px rgba(34, 211, 238, 0.95), inset 0 0 34px rgba(245, 158, 11, 0.7);
     }
 
-    .arc-ring img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
-      display: block;
+    .arc-ring span {
+      font-family: "Orbitron", sans-serif;
+      font-size: 2.6rem;
+      font-weight: 900;
+      color: #fff;
+      text-shadow: 0 0 18px var(--arc-cyan);
     }
 
     .info-list {
@@ -485,31 +505,13 @@
       color: #e2e8f0;
     }
 
-    /* Footer with Ending Image */
     footer {
       text-align: center;
-      padding: 3rem 5% 2.5rem;
+      padding: 2.5rem 5%;
       background: #05070a;
       border-top: 1px solid rgba(34, 211, 238, 0.3);
       position: relative;
       z-index: 2;
-    }
-
-    .footer-banner {
-      max-width: 1080px;
-      margin: 0 auto 1.5rem;
-      border-radius: 14px;
-      overflow: hidden;
-      border: 1px solid rgba(34, 211, 238, 0.4);
-      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.65);
-    }
-
-    .footer-banner img {
-      width: 100%;
-      max-height: 300px;
-      object-fit: cover;
-      object-position: center;
-      display: block;
     }
 
     .footer-arc {
@@ -562,6 +564,13 @@
   <!-- HOME SECTION -->
   <section id="home" class="section-block">
     <div class="page-inner">
+
+      <!-- YOUR IMAGE AT 1ST PAGE TOP -->
+      <div class="hero-banner">
+        <img src="profile.jpg.png" alt="Sabari Vignesh R — Iron Man Banner" />
+        <div class="img-caption caption-iron">// SABARI VIGNESH R — SUIT ONLINE</div>
+      </div>
+
       <div class="hero-top">
         <div>
           <h1 class="section-title iron-glow">Sabari Vignesh R</h1>
@@ -584,7 +593,7 @@
 
         <div class="hud-avatar-box">
           <div class="arc-ring" onclick="toggleReadout('arc-status')" title="Click Arc Reactor">
-            <img src="profile.jpg" alt="Sabari Vignesh R" />
+            <span>SVR</span>
           </div>
           <button class="blast-btn blast-iron" onclick="toggleReadout('arc-status')">
             ⚡ Click: Activate Arc HUD
@@ -772,7 +781,7 @@
 
       <div class="theme-img-card">
         <img src="https://i.pinimg.com/736x/03/12/c8/0312c81572a0f0236192f6801041959a.jpg" alt="J.A.R.V.I.S. AI System Visual" />
-        <div class="img-caption caption-ai">// J.A.R.V.I.S. COMMAND SYSTEM — ACTIVE</div>
+        <div class="img-caption caption-ai">// NEURAL NETWORK & AI AUTOMATION — JARVIS OPERATIONAL</div>
       </div>
 
       <div class="panel panel-ai">
@@ -821,11 +830,7 @@
     </div>
   </section>
 
-  <!-- PAGE ENDING -->
   <footer>
-    <div class="footer-banner">
-      <img src="https://i.pinimg.com/736x/fa/74/88/fa7488be4bc150eaa7347381734dce81.jpg" alt="Portfolio Ending Banner" />
-    </div>
     <div class="footer-arc">ARC</div>
     <p class="hud-font" style="font-size: 0.85rem; color: var(--text-muted);">
       © 2026 SABARI VIGNESH R // ALL SYSTEMS OPERATIONAL
