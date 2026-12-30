@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sabari Vignesh | Personal Intro</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+      --border: #334155;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      margin-bottom: 1.5rem;
+    }
+
+    .avatar {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #38bdf8, #6366f1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin: 0 auto 1rem;
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .tagline {
+      color: var(--accent);
+      font-weight: 500;
+      margin-bottom: 0.75rem;
+    }
+
+    .location {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      margin-bottom: 0.9rem;
+      color: var(--text);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.5rem;
+    }
+
+    p {
+      color: #cbd5e1;
+      margin-bottom: 0.75rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    .project-card {
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+
+    .project-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      margin-bottom: 0.35rem;
+    }
+
+    .project-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 0.4rem;
+      color: var(--text);
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    .skill-tag {
+      background: #0f172a;
+      border: 1px solid var(--border);
+      color: #e2e8f0;
+      padding: 0.4rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+
+    .links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 0.8rem;
+    }
+
+    .btn {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      background: var(--accent);
+      color: #0f172a;
+      font-weight: 600;
+      padding: 0.75rem 1rem;
+      border-radius: 10px;
+      transition: background 0.2s ease;
+    }
+
+    .btn:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn.secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn.secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">SV</div>
+      <h1>Sabari Vignesh</h1>
+      <p class="tagline">Team Lead · Sales & Marketing · AI Agent Creator</p>
+      <p class="location">Chennai, Tamil Nadu, India</p>
+    </header>
+
+    <section>
+      <h2>About Me</h2>
+      <p>
+        I hold a BBA and an MBA in Business Analytics, and currently work as a Team Lead
+        at My Caampus managing sales, marketing, social media, and accounts for a 15-member team.
+      </p>
+      <p>
+        I also conduct career guidance and technology seminars for students across Tamil Nadu,
+        create educational content online, and experiment with building personal AI tools. Right now,
+        I am building my hands-on digital marketing portfolio in Ads, SEO, and Social Media Marketing.
+      </p>
+    </section>
+
+    <section>
+      <h2>Featured Project</h2>
+      <div class="project-card">
+        <span class="project-badge">Personal AI Project</span>
+        <h3>Jarvis — Personal AI Agent & Chatbot</h3>
+        <p>
+          Independently created Jarvis, my own personal AI agent and chatbot designed to assist with
+          everyday tasks, voice-driven workflows, and creative experiments. Built without a traditional
+          coding background to explore how AI tools can boost productivity.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Focus Areas & Skills</h2>
+      <div class="skills">
+        <span class="skill-tag">Sales & Team Leadership</span>
+        <span class="skill-tag">Digital Marketing (Ads & SEO)</span>
+        <span class="skill-tag">Social Media Management</span>
+        <span class="skill-tag">Business Analytics</span>
+        <span class="skill-tag">AI Agents & Chatbots</span>
+        <span class="skill-tag">Career Guidance Seminars</span>
+        <span class="skill-tag">Content Creation</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Connect With Me</h2>
+      <div class="links">
+        <a class="btn" href="mailto:youremail@example.com">Email Me</a>
+        <a class="btn secondary" href="#" target="_blank">LinkedIn</a>
+        <a class="btn secondary" href="#" target="_blank">YouTube</a>
+        <a class="btn secondary" href="#" target="_blank">Instagram</a>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Sabari Vignesh. Built and hosted for free on GitHub Pages.
+    </footer>
+  </div>
+</body>
+</html>
