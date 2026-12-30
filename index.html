@@ -200,3 +200,674 @@
       color: #fff;
       text-shadow: 0 0 22px rgba(220, 38, 38, 0.8);
     }
+
+    .doom-glow {
+      color: #ecfdf5;
+      text-shadow: 0 0 20px rgba(16, 185, 129, 0.75);
+    }
+
+    .ai-glow {
+      color: #ecfeff;
+      text-shadow: 0 0 22px rgba(34, 211, 238, 0.8);
+    }
+
+    /* Glass Panels & Grids */
+    .panel {
+      border-radius: 16px;
+      padding: 1.65rem;
+      backdrop-filter: blur(12px);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .panel:hover {
+      transform: translateY(-3px);
+    }
+
+    .panel-iron {
+      background: var(--card-iron);
+      border: 1px solid rgba(220, 38, 38, 0.5);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5), inset 0 0 24px rgba(220, 38, 38, 0.14);
+    }
+
+    .panel-doom {
+      background: var(--card-doom);
+      border: 1px solid rgba(16, 185, 129, 0.5);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5), inset 0 0 24px rgba(16, 185, 129, 0.12);
+    }
+
+    .panel-ai {
+      background: var(--card-ai);
+      border: 1px solid rgba(34, 211, 238, 0.5);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5), inset 0 0 24px rgba(34, 211, 238, 0.12);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.35rem;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+    }
+
+    .mt-1 { margin-top: 1rem; }
+    .mt-2 { margin-top: 1.65rem; }
+
+    /* Hero Layout */
+    .hero-top {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 2rem;
+      align-items: center;
+      margin-bottom: 1.6rem;
+    }
+
+    /* Styled Image & Video Cards */
+    .theme-img-card {
+      width: 100%;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      margin-bottom: 1.5rem;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.6);
+      background: #0b0b0f;
+    }
+
+    .theme-img-card img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.5s ease;
+    }
+
+    .theme-img-card:hover img {
+      transform: scale(1.04);
+    }
+
+    .video-embed-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 1rem;
+      background: #070509;
+    }
+
+    .video-embed-wrap iframe {
+      max-width: 100%;
+      border-radius: 10px;
+      border: none;
+    }
+
+    .img-caption {
+      padding: 0.6rem 1rem;
+      font-size: 0.78rem;
+      font-family: "Orbitron", sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      background: rgba(0, 0, 0, 0.72);
+    }
+
+    .caption-iron { color: var(--iron-gold); border-top: 1px solid var(--iron-red); }
+    .caption-doom { color: var(--doom-green); border-top: 1px solid var(--doom-green); }
+    .caption-ai { color: var(--arc-cyan); border-top: 1px solid var(--arc-cyan); }
+
+    /* Arc Reactor Avatar */
+    .hud-avatar-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .arc-ring {
+      width: 184px;
+      height: 184px;
+      border-radius: 50%;
+      border: 3px solid var(--arc-cyan);
+      box-shadow: 0 0 32px rgba(34, 211, 238, 0.65), inset 0 0 28px rgba(245, 158, 11, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle, rgba(34, 211, 238, 0.22), rgba(220, 38, 38, 0.25));
+      cursor: pointer;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .arc-ring:hover {
+      transform: scale(1.06);
+      box-shadow: 0 0 52px rgba(34, 211, 238, 0.95), inset 0 0 34px rgba(245, 158, 11, 0.7);
+    }
+
+    .arc-ring span {
+      font-family: "Orbitron", sans-serif;
+      font-size: 2.6rem;
+      font-weight: 900;
+      color: #fff;
+      text-shadow: 0 0 18px var(--arc-cyan);
+    }
+
+    .info-list {
+      list-style: none;
+      display: grid;
+      gap: 0.45rem;
+      font-size: 0.98rem;
+    }
+
+    .info-list strong {
+      color: var(--iron-gold);
+    }
+
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 1rem;
+    }
+
+    .chip {
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.35rem 0.8rem;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    /* Highlighted Clickable Buttons */
+    .blast-btn {
+      font-family: "Orbitron", sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.75rem 1.4rem;
+      border-radius: 10px;
+      cursor: pointer;
+      border: 2px solid;
+      transition: all 0.2s ease;
+      animation: btnGlow 2.2s infinite alternate;
+    }
+
+    @keyframes btnGlow {
+      from { transform: scale(1); }
+      to { transform: scale(1.03); }
+    }
+
+    .blast-iron {
+      background: rgba(220, 38, 38, 0.35);
+      color: #fff;
+      border-color: var(--iron-gold);
+      box-shadow: 0 0 18px rgba(245, 158, 11, 0.55);
+    }
+
+    .blast-iron:hover {
+      background: var(--iron-red);
+      box-shadow: 0 0 32px rgba(220, 38, 38, 0.95);
+    }
+
+    .blast-doom {
+      background: rgba(16, 185, 129, 0.28);
+      color: #ecfdf5;
+      border-color: var(--doom-green);
+      box-shadow: 0 0 18px rgba(16, 185, 129, 0.55);
+    }
+
+    .blast-doom:hover {
+      background: var(--doom-green);
+      color: #051611;
+      box-shadow: 0 0 32px rgba(16, 185, 129, 0.95);
+    }
+
+    .blast-ai {
+      background: rgba(34, 211, 238, 0.26);
+      color: #ecfeff;
+      border-color: var(--arc-cyan);
+      box-shadow: 0 0 18px rgba(34, 211, 238, 0.55);
+    }
+
+    .blast-ai:hover {
+      background: var(--arc-cyan);
+      color: #06131c;
+      box-shadow: 0 0 32px rgba(34, 211, 238, 0.95);
+    }
+
+    .hud-readout {
+      margin-top: 1rem;
+      padding: 0.95rem 1.2rem;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      display: none;
+      animation: pulseIn 0.3s ease;
+    }
+
+    .hud-readout.active {
+      display: block;
+    }
+
+    @keyframes pulseIn {
+      from { opacity: 0; transform: scale(0.97); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    /* Timeline */
+    .timeline {
+      border-left: 3px solid var(--doom-green);
+      padding-left: 1.4rem;
+      display: grid;
+      gap: 1.1rem;
+    }
+
+    .timeline-item h4 {
+      color: var(--doom-silver);
+      font-size: 0.95rem;
+      margin-bottom: 0.2rem;
+    }
+
+    /* Step Flow */
+    .step-card {
+      text-align: center;
+      padding: 1.15rem 0.9rem;
+      border-radius: 12px;
+      background: rgba(220, 38, 38, 0.16);
+      border: 1px solid rgba(34, 211, 238, 0.45);
+    }
+
+    .step-card strong {
+      display: block;
+      font-family: "Orbitron", sans-serif;
+      color: var(--arc-cyan);
+      margin-bottom: 0.35rem;
+    }
+
+    .panel h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .iron-heading { color: var(--iron-gold); }
+    .doom-heading { color: var(--doom-green); }
+    .ai-heading { color: var(--arc-cyan); }
+
+    ul.clean-list {
+      padding-left: 1.15rem;
+      display: grid;
+      gap: 0.4rem;
+      font-size: 0.95rem;
+      color: #e2e8f0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2.5rem 5%;
+      background: #05070a;
+      border-top: 1px solid rgba(34, 211, 238, 0.3);
+      position: relative;
+      z-index: 2;
+    }
+
+    .footer-arc {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      margin: 0 auto 0.85rem;
+      border: 2px solid var(--arc-cyan);
+      box-shadow: 0 0 18px rgba(34, 211, 238, 0.65);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Orbitron", sans-serif;
+      font-size: 0.72rem;
+      color: var(--arc-cyan);
+    }
+
+    @media (max-width: 820px) {
+      .hero-top,
+      .grid-2,
+      .grid-4 {
+        grid-template-columns: 1fr;
+      }
+
+      .section-block {
+        padding-top: 8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Animated Battle Energy Background -->
+  <div class="energy-bg">
+    <div class="beam beam-iron"></div>
+    <div class="beam beam-doom"></div>
+    <div class="beam beam-arc"></div>
+  </div>
+
+  <nav>
+    <a href="#home" class="brand">Sabari Vignesh R</a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#leadership">Leadership</a></li>
+      <li><a href="#growth">Growth</a></li>
+      <li><a href="#ai-system">AI System</a></li>
+    </ul>
+  </nav>
+
+  <!-- HOME SECTION -->
+  <section id="home" class="section-block">
+    <div class="page-inner">
+      <div class="hero-top">
+        <div>
+          <h1 class="section-title iron-glow">Sabari Vignesh R</h1>
+          <ul class="info-list">
+            <li><strong>Role:</strong> Marketing Head and Team Lead at My Caampus</li>
+            <li><strong>Location:</strong> Selaiyur, Chennai, Tamil Nadu, India</li>
+            <li><strong>Contact:</strong> svigneshcr777@gmail.com</li>
+            <li><strong>Portfolio:</strong> Marketing Portfolio (in progress)</li>
+          </ul>
+          <p class="mt-1" style="color: #e2e8f0;">
+            I am a business graduate (MBA 2023–2025, BBA 2020–2023) and the Marketing Head and Team Lead at My Caampus, where I lead sales, marketing, and a 7-member team. I enjoy solving problems, growing brands through digital marketing, and using AI tools to work faster and smarter.
+          </p>
+          <div class="chip-row">
+            <span class="chip">Digital Marketing (SEO, Paid Ads, Content)</span>
+            <span class="chip">Sales & CRM Workflows</span>
+            <span class="chip">Team Leadership & Management</span>
+            <span class="chip">Video Editing & AI Productivity</span>
+          </div>
+        </div>
+
+        <div class="hud-avatar-box">
+          <div class="arc-ring" onclick="toggleReadout('arc-status')" title="Click Arc Reactor">
+            <span>SVR</span>
+          </div>
+          <button class="blast-btn blast-iron" onclick="toggleReadout('arc-status')">
+            ⚡ Click: Activate Arc HUD
+          </button>
+          <div id="arc-status" class="hud-readout panel-iron" style="width: 100%; text-align: center;">
+            <strong>TOP GOAL:</strong> Build JARVIS for my personal assistance.<br />
+            <span style="color: var(--iron-gold);">Active: My Caampus (7-member team) • Website & App • Free AI Mastery</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Pinterest Video Embed (1st Page) -->
+      <div class="theme-img-card">
+        <div class="video-embed-wrap">
+          <iframe src="https://assets.pinterest.com/ext/embed.html?id=845973111298302062" height="438" width="600" frameborder="0" scrolling="no"></iframe>
+        </div>
+        <div class="img-caption caption-iron">// FEATURED VIDEO — IRON MAN & DOCTOR DOOM</div>
+      </div>
+
+      <!-- 4 Images on 1st Page -->
+      <div class="grid-2">
+        <div class="theme-img-card">
+          <img src="https://i.pinimg.com/736x/b8/69/9d/b8699de589c35c80eb885917ee9d0034.jpg" alt="Iron Man & Doctor Doom Visual 1" />
+          <div class="img-caption caption-iron">// ARMOR SYSTEMS ACTIVE — PRECISION & INNOVATION</div>
+        </div>
+        <div class="theme-img-card">
+          <img src="https://i.pinimg.com/736x/c2/4f/a8/c24fa80d645d9ae0746077b41fb3d8b9.jpg" alt="Iron Man & Doctor Doom Visual 2" />
+          <div class="img-caption caption-doom">// DUAL POWER — STRATEGY & EXECUTION</div>
+        </div>
+        <div class="theme-img-card">
+          <img src="https://i.pinimg.com/736x/cc/1b/e9/cc1be940386ef939e7be90f40f0d9cb0.jpg" alt="Iron Man & Doctor Doom Visual 3" />
+          <div class="img-caption caption-iron">// COMMAND PROTOCOL — HIGH IMPACT</div>
+        </div>
+        <div class="theme-img-card">
+          <img src="https://i.pinimg.com/736x/c0/ff/db/c0ffdbfb75eac673a3d8e843633dc31e.jpg" alt="Iron Man & Doctor Doom Visual 4" />
+          <div class="img-caption caption-doom">// MULTIVERSE VISION — NEXT LEVEL</div>
+        </div>
+      </div>
+
+      <div class="panel panel-iron">
+        <h3 class="iron-heading">Current Focus & Active Projects</h3>
+        <ul class="clean-list">
+          <li><strong>Top Goal:</strong> Build JARVIS for my personal assistance.</li>
+          <li>Leading sales, marketing, and operations at <strong>My Caampus</strong> (7-member team).</li>
+          <li>Creating a <strong>Website and Application</strong>.</li>
+          <li>Equipping AI to its max out of free tools and exploring AI daily.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEADERSHIP SECTION -->
+  <section id="leadership" class="section-block">
+    <div class="page-inner">
+      <h2 class="section-title iron-glow">Leadership & Execution</h2>
+
+      <div class="grid-2">
+        <div class="theme-img-card">
+          <img src="https://i.pinimg.com/1200x/d6/01/68/d6016865af34cc7c5889657fd0ed035f.jpg" alt="Tactical Leadership Visual 1" />
+          <div class="img-caption caption-iron">// TACTICAL LEADERSHIP — STRUCTURING TEAMS & GROWTH</div>
+        </div>
+        <div class="theme-img-card">
+          <img src="https://i.pinimg.com/736x/e8/89/ce/e889ced2e1a23bdb587935f860c15688.jpg" alt="Tactical Leadership Visual 2" />
+          <div class="img-caption caption-iron">// EXECUTION — OWNERSHIP & RESULTS</div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="panel panel-iron">
+          <h3 class="iron-heading">How I Lead</h3>
+          <p><strong>Main Idea:</strong> Lead by sharing clear goals, taking quick action, and helping every team member succeed.</p>
+          <p class="mt-1"><strong>Style:</strong> Solve problems fast, take responsibility for results, and communicate clearly.</p>
+        </div>
+
+        <div class="panel panel-iron">
+          <h3 class="iron-heading">Working with People</h3>
+          <p><strong>Teamwork:</strong> I guide a 7-member team at My Caampus by dividing tasks clearly, tracking progress, and keeping quality high.</p>
+          <p class="mt-1"><strong>Helping Others Grow:</strong> Encourage clear communication, regular check-ins, and hands-on learning.</p>
+        </div>
+      </div>
+
+      <div class="grid-2 mt-2">
+        <div class="panel panel-iron">
+          <h3 class="iron-heading">Example 1 — Leading My Caampus</h3>
+          <ul class="clean-list">
+            <li><strong>Problem:</strong> Needed to organize outreach, sales, and marketing with a growing team.</li>
+            <li><strong>Action:</strong> Stepped up as Team Lead, overseeing sales, marketing, and a 7-member team.</li>
+            <li><strong>Result:</strong> Built a structured workflow to run sales and marketing campaigns together as a team.</li>
+          </ul>
+        </div>
+
+        <div class="panel panel-iron">
+          <h3 class="iron-heading">Example 2 — Sunstone Eduversity Internship (May–July 2024)</h3>
+          <ul class="clean-list">
+            <li><strong>Problem:</strong> Needed to support marketing and sales execution while keeping track of leads.</li>
+            <li><strong>Action:</strong> Managed marketing, sales, and CRM activities hands-on during the internship.</li>
+            <li><strong>Result:</strong> Gained real-world experience connecting marketing efforts to sales outcomes.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="panel panel-iron mt-2">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+          <h3 class="iron-heading" style="margin: 0;">How I Make Decisions</h3>
+          <button class="blast-btn blast-iron" onclick="toggleReadout('repulsor-msg')">⚡ Click: Fire Repulsor Check</button>
+        </div>
+        <div class="grid-4 mt-1">
+          <div class="step-card">
+            <strong>1. Check</strong>
+            Look at the key facts and feedback quickly.
+          </div>
+          <div class="step-card">
+            <strong>2. Test</strong>
+            Try a small, simple idea first.
+          </div>
+          <div class="step-card">
+            <strong>3. Do</strong>
+            Put the plan into action and own the outcome.
+          </div>
+          <div class="step-card">
+            <strong>4. Improve</strong>
+            Learn from what happened and do it even better next time.
+          </div>
+        </div>
+        <div id="repulsor-msg" class="hud-readout panel-iron">
+          ⚡ <strong>DECISION PROTOCOL ENGAGED:</strong> Check → Test → Do → Improve. Built for fast team execution at My Caampus.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GROWTH SECTION -->
+  <section id="growth" class="section-block">
+    <div class="page-inner">
+      <h2 class="section-title doom-glow">Growth, Skills & Roadmap</h2>
+
+      <div class="grid-2">
+        <div class="theme-img-card">
+          <img src="https://i.pinimg.com/736x/32/47/ef/3247ef9961922084287b67b0267f4afe.jpg" alt="Growth & Strategy Visual 1" />
+          <div class="img-caption caption-doom">// DISCIPLINE & STRATEGIC MASTERY</div>
+        </div>
+        <div class="theme-img-card">
+          <img src="https://i.pinimg.com/736x/f8/1b/80/f81b80bb9c11052e75e75a6859a3bab2.jpg" alt="Growth & Strategy Visual 2" />
+          <div class="img-caption caption-doom">// CONTINUOUS EVOLUTION & AMBITION</div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="panel panel-doom">
+          <h3 class="doom-heading">Growth Mindset</h3>
+          <p><strong>Main Idea:</strong> Stay disciplined, keep building strong skills, and turn challenges into progress.</p>
+          <p class="mt-1"><strong>Approach:</strong> Treat every setback as a problem you can solve with smart planning and hard work.</p>
+        </div>
+
+        <div class="panel panel-doom">
+          <h3 class="doom-heading">Key Skills</h3>
+          <ul class="clean-list">
+            <li><strong>Marketing & Sales:</strong> Digital Marketing (SEO, paid ads), sales, and CRM workflows.</li>
+            <li><strong>Media & Content:</strong> Video editing and content creation with <strong>Premiere Pro</strong> and <strong>CapCut</strong>.</li>
+            <li><strong>Leadership & Strategy:</strong> Team management, planning, analytics, and interview preparation.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="panel panel-doom mt-2">
+        <h3 class="doom-heading">Progress So Far</h3>
+        <div class="timeline mt-1">
+          <div class="timeline-item">
+            <h4>Where I Started</h4>
+            <p>Earned my <strong>BBA</strong> from Guru Nanak College (2020–2023).</p>
+          </div>
+          <div class="timeline-item">
+            <h4>Where I Built Experience</h4>
+            <p>Completed my <strong>MBA</strong> (2023–2025, ISSM Business School / Malaysia University of Science and Technology) and interned at <strong>Sunstone Eduversity</strong> (May–July 2024).</p>
+          </div>
+          <div class="timeline-item">
+            <h4>Where I Am Now</h4>
+            <p>Leading <strong>My Caampus</strong> and pursuing a digital marketing course.</p>
+          </div>
+          <div class="timeline-item">
+            <h4>What Is Next</h4>
+            <p>Exploring AI to its full for free cost, making use of it, and building more agents.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel panel-doom mt-2">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+          <h3 class="doom-heading" style="margin: 0;">Future Plan</h3>
+          <button class="blast-btn blast-doom" onclick="toggleReadout('doom-msg')">🟢 Click: Scan Future Roadmap</button>
+        </div>
+        <div class="grid-2 mt-1">
+          <div style="padding: 1rem; border-radius: 10px; background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.35);">
+            <strong style="color: var(--doom-green);">Next 90 Days</strong>
+            <p style="margin-top: 0.3rem;">Exploring AI to its full for free cost, making use of it, and building more agents.</p>
+          </div>
+          <div style="padding: 1rem; border-radius: 10px; background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.35);">
+            <strong style="color: var(--doom-green);">Next 1 Year</strong>
+            <p style="margin-top: 0.3rem;">Step into a senior marketing leadership role combining strategy, analytics, and AI.</p>
+          </div>
+        </div>
+        <div id="doom-msg" class="hud-readout panel-doom">
+          🟢 <strong>ROADMAP LOCKED:</strong> Steady progression toward senior marketing leadership powered by analytics and AI.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI SYSTEM SECTION -->
+  <section id="ai-system" class="section-block">
+    <div class="page-inner">
+      <h2 class="section-title ai-glow">The J.A.R.V.I.S. AI System</h2>
+
+      <!-- 2 Images in AI System Section -->
+      <div class="grid-2">
+        <div class="theme-img-card">
+          <img src="https://i.pinimg.com/736x/62/24/04/622404298c76b3a108355b83505d7d6f.jpg" alt="J.A.R.V.I.S. AI System Visual 1" />
+          <div class="img-caption caption-ai">// NEURAL NETWORK & AI AUTOMATION</div>
+        </div>
+        <div class="theme-img-card">
+          <img src="https://i.pinimg.com/736x/dc/04/c8/dc04c8811437f51bd1ba38754ec73012.jpg" alt="J.A.R.V.I.S. AI System Visual 2" />
+          <div class="img-caption caption-ai">// JARVIS INTERFACE — OPERATIONAL</div>
+        </div>
+      </div>
+
+      <div class="panel panel-ai">
+        <h3 class="ai-heading">System Overview</h3>
+        <p><strong>Purpose:</strong> A simple set of AI tools that handle routine tasks, speed up research, and help me make better decisions.</p>
+        <p class="mt-1"><strong>Main Rules:</strong> Fast, reliable, easy to use, and always under my control.</p>
+      </div>
+
+      <div class="grid-2 mt-2">
+        <div class="panel panel-ai">
+          <h3 class="ai-heading">Tools I Use</h3>
+          <ul class="clean-list">
+            <li><strong>AI Assistants:</strong> Voice and chat AI assistants (including Jarvis) for daily planning and quick answers.</li>
+            <li><strong>Notes & Memory:</strong> Google Docs and organized notes for career, project, and learning tracking.</li>
+            <li><strong>Media & Creation:</strong> Premiere Pro and CapCut for editing videos and marketing content.</li>
+            <li><strong>Marketing & CRM:</strong> CRM workflows and digital marketing tools for tracking outreach and campaigns.</li>
+          </ul>
+        </div>
+
+        <div class="panel panel-ai">
+          <h3 class="ai-heading">Daily AI Tasks</h3>
+          <ul class="clean-list">
+            <li><strong>Research:</strong> Gather and summarize market info and company backgrounds.</li>
+            <li><strong>Planning:</strong> Keep track of priorities, daily to-dos, and career milestones.</li>
+            <li><strong>Writing & Creating:</strong> Draft clear emails, posts, marketing copy, and project outlines.</li>
+            <li><strong>Checking Progress:</strong> Review work regularly and spot what to improve next.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="panel panel-ai mt-2">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+          <h3 class="ai-heading" style="margin: 0;">Privacy & Next Steps</h3>
+          <button class="blast-btn blast-ai" onclick="toggleReadout('jarvis-msg')">🤖 Click: Run J.A.R.V.I.S. Diagnostics</button>
+        </div>
+        <p class="mt-1"><strong>Human Control:</strong> Final career choices, private details, and key approvals always stay with me.</p>
+        <ul class="clean-list mt-1">
+          <li>Use AI to polish and organize the new marketing portfolio.</li>
+          <li>Automate routine research and follow-up checklists for My Caampus.</li>
+          <li>Keep updating this document with new wins and skills.</li>
+        </ul>
+        <div id="jarvis-msg" class="hud-readout panel-ai">
+          🤖 <strong>J.A.R.V.I.S. ONLINE:</strong> All 4 modules (Assistants, Memory, Media, Marketing/CRM) operational under full human control.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-arc">ARC</div>
+    <p class="hud-font" style="font-size: 0.85rem; color: var(--text-muted);">
+      © 2026 SABARI VIGNESH R // ALL SYSTEMS OPERATIONAL
+    </p>
+  </footer>
+
+  <script>
+    function toggleReadout(id) {
+      const el = document.getElementById(id);
+      if (el) {
+        el.classList.toggle("active");
+      }
+    }
+  </script>
+</body>
+</html>
