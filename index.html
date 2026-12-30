@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sabari Vignesh | Iron Man & Doctor Doom Dossier</title>
+  <title>Sabari Vignesh // Dossier</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -11,11 +11,9 @@
     :root {
       --bg-dark: #09060a;
       --iron-red: #dc2626;
-      --iron-red-deep: #450a0a;
       --iron-gold: #f59e0b;
       --arc-cyan: #22d3ee;
       --doom-green: #10b981;
-      --doom-emerald: #064e3b;
       --doom-silver: #cbd5e1;
       --text-main: #f8fafc;
       --text-muted: #cbd5e1;
@@ -37,7 +35,7 @@
     body {
       background: var(--bg-dark);
       color: var(--text-main);
-      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: "Plus Jakarta Sans", sans-serif;
       line-height: 1.65;
       overflow-x: hidden;
     }
@@ -101,8 +99,8 @@
       text-shadow: 0 0 10px rgba(34, 211, 238, 0.7);
     }
 
-    /* Shared Page Section Styles */
-    .dossier-page {
+    /* Section Styles */
+    .section-block {
       min-height: 100vh;
       padding: 6.5rem 5% 4.5rem;
       position: relative;
@@ -120,28 +118,28 @@
     }
 
     /* Page Backgrounds */
-    #page-1 {
+    #section-home {
       background:
         radial-gradient(circle at 18% 30%, rgba(220, 38, 38, 0.34), transparent 48%),
         radial-gradient(circle at 82% 70%, rgba(16, 185, 129, 0.26), transparent 48%),
         linear-gradient(135deg, #160608 0%, #09060a 50%, #061410 100%);
     }
 
-    #page-2 {
+    #section-leadership {
       background:
         radial-gradient(circle at 80% 25%, rgba(220, 38, 38, 0.32), transparent 50%),
         radial-gradient(circle at 15% 80%, rgba(245, 158, 11, 0.2), transparent 45%),
         linear-gradient(160deg, #1c070a 0%, #0d0507 100%);
     }
 
-    #page-3 {
+    #section-growth {
       background:
         radial-gradient(circle at 20% 25%, rgba(16, 185, 129, 0.28), transparent 48%),
         radial-gradient(circle at 85% 75%, rgba(203, 213, 225, 0.14), transparent 45%),
         linear-gradient(160deg, #051611 0%, #080d0b 100%);
     }
 
-    #page-4 {
+    #section-ai {
       background:
         radial-gradient(circle at 50% 20%, rgba(34, 211, 238, 0.24), transparent 52%),
         radial-gradient(circle at 80% 80%, rgba(220, 38, 38, 0.18), transparent 45%),
@@ -248,7 +246,7 @@
     .mt-1 { margin-top: 1rem; }
     .mt-2 { margin-top: 1.65rem; }
 
-    /* Hero Layout (Page 1) */
+    /* Hero Layout */
     .hero-top {
       display: grid;
       grid-template-columns: 1.3fr 0.7fr;
@@ -256,6 +254,35 @@
       align-items: center;
       margin-bottom: 1.6rem;
     }
+
+    /* Styled Image Cards */
+    .theme-img-card {
+      width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.15);
+      margin-bottom: 1rem;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+    }
+
+    .theme-img-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .img-caption {
+      padding: 0.5rem 0.85rem;
+      font-size: 0.78rem;
+      font-family: "Orbitron", sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      background: rgba(0,0,0,0.5);
+    }
+
+    .caption-iron { color: var(--iron-gold); border-top: 1px solid var(--iron-red); }
+    .caption-doom { color: var(--doom-green); border-top: 1px solid var(--doom-green); }
 
     .hud-avatar-box {
       display: flex;
@@ -386,7 +413,7 @@
       to { opacity: 1; transform: scale(1); }
     }
 
-    /* Timeline (Page 3) */
+    /* Timeline */
     .timeline {
       border-left: 3px solid var(--doom-green);
       padding-left: 1.4rem;
@@ -400,7 +427,7 @@
       margin-bottom: 0.2rem;
     }
 
-    /* 4-Step Flow (Page 2) */
+    /* Step Flow */
     .step-card {
       text-align: center;
       padding: 1.1rem 0.9rem;
@@ -414,25 +441,6 @@
       font-family: "Orbitron", sans-serif;
       color: var(--arc-cyan);
       margin-bottom: 0.35rem;
-    }
-
-    /* Quick Guide */
-    .guide-link {
-      text-decoration: none;
-      color: var(--text-main);
-      display: flex;
-      flex-direction: column;
-      gap: 0.3rem;
-      padding: 1rem;
-      border-radius: 12px;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      transition: border-color 0.2s, transform 0.2s;
-    }
-
-    .guide-link:hover {
-      border-color: var(--iron-gold);
-      transform: translateY(-2px);
     }
 
     .panel h3 {
@@ -482,7 +490,7 @@
         grid-template-columns: 1fr;
       }
 
-      .dossier-page {
+      .section-block {
         padding-top: 8rem;
       }
     }
@@ -491,23 +499,23 @@
 <body>
 
   <nav>
-    <a href="#page-1" class="brand">
+    <a href="#section-home" class="brand">
       <span class="iron-txt">SABARI</span> // <span class="doom-txt">DOSSIER</span>
     </a>
     <ul class="nav-links">
-      <li><a href="#page-1">01 Home</a></li>
-      <li><a href="#page-2">02 Leadership</a></li>
-      <li><a href="#page-3">03 Growth</a></li>
-      <li><a href="#page-4">04 AI System</a></li>
+      <li><a href="#section-home">Home</a></li>
+      <li><a href="#section-leadership">Leadership</a></li>
+      <li><a href="#section-growth">Growth</a></li>
+      <li><a href="#section-ai">AI System</a></li>
     </ul>
   </nav>
 
-  <!-- PAGE 1: HOME -->
-  <section id="page-1" class="dossier-page">
+  <!-- HOME SECTION -->
+  <section id="section-home" class="section-block">
     <div class="page-inner">
-      <span class="badge badge-iron">Page 1 // Dual Theme: Iron Man & Doctor Doom</span>
       <div class="hero-top">
         <div>
+          <span class="badge badge-iron">Dual Theme: Iron Man & Doctor Doom</span>
           <h1 class="section-title iron-glow">Sabari Vignesh</h1>
           <ul class="info-list">
             <li><strong>Role:</strong> Marketing Head and Team Lead at My Caampus</li>
@@ -540,27 +548,14 @@
         </div>
       </div>
 
-      <div class="grid-4 mt-2">
-        <a href="#page-1" class="guide-link">
-          <span class="hud-font" style="color: var(--iron-gold);">01 // HOME</span>
-          <span style="font-size: 0.85rem; color: var(--text-muted);">Who I am, what I do, and my current goals.</span>
-        </a>
-        <a href="#page-2" class="guide-link">
-          <span class="hud-font" style="color: var(--iron-red);">02 // LEADERSHIP</span>
-          <span style="font-size: 0.85rem; color: var(--text-muted);">Iron Man: Leading My Caampus and key projects.</span>
-        </a>
-        <a href="#page-3" class="guide-link">
-          <span class="hud-font" style="color: var(--doom-green);">03 // GROWTH</span>
-          <span style="font-size: 0.85rem; color: var(--text-muted);">Doctor Doom: Education, skills, and career plan.</span>
-        </a>
-        <a href="#page-4" class="guide-link">
-          <span class="hud-font" style="color: var(--arc-cyan);">04 // AI SYSTEM</span>
-          <span style="font-size: 0.85rem; color: var(--text-muted);">Iron Man: J.A.R.V.I.S. tools and daily AI routines.</span>
-        </a>
+      <!-- Theme Image Card 1 -->
+      <div class="theme-img-card">
+        <img src="https://images.unsplash.com/photo-1635863138275-d9b352945814?auto=format&fit=crop&w=1400&q=80" alt="Iron Man Armor / Tech Theme" />
+        <div class="img-caption caption-iron">// ARMOR SYSTEMS ACTIVE — PRECISION & INNOVATION</div>
       </div>
 
       <div class="panel panel-iron mt-2">
-        <h3 class="iron-heading">1.4 Current Focus & Active Projects</h3>
+        <h3 class="iron-heading">Current Focus & Active Projects</h3>
         <ul class="clean-list">
           <li><strong>Top Goal:</strong> Build JARVIS for my personal assistance.</li>
           <li>Leading sales, marketing, and operations at <strong>My Caampus</strong> (7-member team).</li>
@@ -571,21 +566,27 @@
     </div>
   </section>
 
-  <!-- PAGE 2: LEADERSHIP (IRON MAN) -->
-  <section id="page-2" class="dossier-page">
+  <!-- LEADERSHIP SECTION -->
+  <section id="section-leadership" class="section-block">
     <div class="page-inner">
-      <span class="badge badge-iron">Page 2 // Iron Man Theme</span>
+      <span class="badge badge-iron">Leadership & Execution</span>
       <h2 class="section-title iron-glow">Leadership & Execution</h2>
+
+      <!-- Theme Image Card 2 -->
+      <div class="theme-img-card">
+        <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=1400&q=80" alt="Iron Man HUD / Tech Network" />
+        <div class="img-caption caption-iron">// TACTICAL LEADERSHIP — STRUCTURING TEAMS & GROWTH</div>
+      </div>
 
       <div class="grid-2">
         <div class="panel panel-iron">
-          <h3 class="iron-heading">2.1 How I Lead</h3>
+          <h3 class="iron-heading">How I Lead</h3>
           <p><strong>Main Idea:</strong> Lead by sharing clear goals, taking quick action, and helping every team member succeed.</p>
           <p class="mt-1"><strong>Style:</strong> Solve problems fast, take responsibility for results, and communicate clearly.</p>
         </div>
 
         <div class="panel panel-iron">
-          <h3 class="iron-heading">2.3 Working with People</h3>
+          <h3 class="iron-heading">Working with People</h3>
           <p><strong>Teamwork:</strong> I guide a 7-member team at My Caampus by dividing tasks clearly, tracking progress, and keeping quality high.</p>
           <p class="mt-1"><strong>Helping Others Grow:</strong> Encourage clear communication, regular check-ins, and hands-on learning.</p>
         </div>
@@ -613,7 +614,7 @@
 
       <div class="panel panel-iron mt-2">
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
-          <h3 class="iron-heading" style="margin: 0;">2.4 How I Make Decisions (4-Step HUD Flow)</h3>
+          <h3 class="iron-heading" style="margin: 0;">How I Make Decisions (4-Step HUD Flow)</h3>
           <button class="blast-btn blast-iron" onclick="toggleReadout('repulsor-msg')">Fire Repulsor Check</button>
         </div>
         <div class="grid-4 mt-1">
@@ -641,21 +642,27 @@
     </div>
   </section>
 
-  <!-- PAGE 3: GROWTH (DOCTOR DOOM) -->
-  <section id="page-3" class="dossier-page">
+  <!-- GROWTH SECTION (DOCTOR DOOM) -->
+  <section id="section-growth" class="section-block">
     <div class="page-inner">
-      <span class="badge badge-doom">Page 3 // Doctor Doom Theme</span>
+      <span class="badge badge-doom">Growth & Strategy</span>
       <h2 class="section-title doom-glow">Growth, Skills & Roadmap</h2>
+
+      <!-- Theme Image Card 3 -->
+      <div class="theme-img-card">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=80" alt="Doctor Doom Futuristic Tech / Growth" />
+        <div class="img-caption caption-doom">// LATVERIAN DOMINATION — DISCIPLINE & STRATEGIC MASTERY</div>
+      </div>
 
       <div class="grid-2">
         <div class="panel panel-doom">
-          <h3 class="doom-heading">3.1 Growth Mindset</h3>
+          <h3 class="doom-heading">Growth Mindset</h3>
           <p><strong>Main Idea:</strong> Stay disciplined, keep building strong skills, and turn challenges into progress.</p>
           <p class="mt-1"><strong>Approach:</strong> Treat every setback as a problem you can solve with smart planning and hard work.</p>
         </div>
 
         <div class="panel panel-doom">
-          <h3 class="doom-heading">3.2 Key Skills</h3>
+          <h3 class="doom-heading">Key Skills</h3>
           <ul class="clean-list">
             <li><strong>Marketing & Sales:</strong> Digital Marketing (SEO, paid ads), sales, and CRM workflows.</li>
             <li><strong>Media & Content:</strong> Video editing and content creation with <strong>Premiere Pro</strong> and <strong>CapCut</strong>.</li>
@@ -665,7 +672,7 @@
       </div>
 
       <div class="panel panel-doom mt-2">
-        <h3 class="doom-heading">3.3 Progress So Far</h3>
+        <h3 class="doom-heading">Progress So Far</h3>
         <div class="timeline mt-1">
           <div class="timeline-item">
             <h4>Where I Started</h4>
@@ -688,7 +695,7 @@
 
       <div class="panel panel-doom mt-2">
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
-          <h3 class="doom-heading" style="margin: 0;">3.5 Future Plan</h3>
+          <h3 class="doom-heading" style="margin: 0;">Future Plan</h3>
           <button class="blast-btn blast-doom" onclick="toggleReadout('doom-msg')">Scan Future Roadmap</button>
         </div>
         <div class="grid-2 mt-1">
@@ -708,21 +715,27 @@
     </div>
   </section>
 
-  <!-- PAGE 4: AI SYSTEM (IRON MAN / J.A.R.V.I.S.) -->
-  <section id="page-4" class="dossier-page">
+  <!-- AI SYSTEM SECTION (IRON MAN / J.A.R.V.I.S.) -->
+  <section id="section-ai" class="section-block">
     <div class="page-inner">
-      <span class="badge badge-ai">Page 4 // Iron Man J.A.R.V.I.S. HUD</span>
+      <span class="badge badge-ai">J.A.R.V.I.S. AI System</span>
       <h2 class="section-title ai-glow">The J.A.R.V.I.S. AI System</h2>
 
+      <!-- Theme Image Card 4 -->
+      <div class="theme-img-card">
+        <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1400&q=80" alt="Iron Man Neural Network / Tech Grid" />
+        <div class="img-caption">// NEURAL NETWORK & AI AUTOMATION — JARVIS OPERATIONAL</div>
+      </div>
+
       <div class="panel panel-ai">
-        <h3 class="ai-heading">4.1 System Overview</h3>
+        <h3 class="ai-heading">System Overview</h3>
         <p><strong>Purpose:</strong> A simple set of AI tools that handle routine tasks, speed up research, and help me make better decisions.</p>
         <p class="mt-1"><strong>Main Rules:</strong> Fast, reliable, easy to use, and always under my control.</p>
       </div>
 
       <div class="grid-2 mt-2">
         <div class="panel panel-ai">
-          <h3 class="ai-heading">4.2 Tools I Use (2×2 HUD Grid)</h3>
+          <h3 class="ai-heading">Tools I Use (2×2 HUD Grid)</h3>
           <ul class="clean-list">
             <li><strong>AI Assistants:</strong> Voice and chat AI assistants (including Jarvis) for daily planning and quick answers.</li>
             <li><strong>Notes & Memory:</strong> Google Docs and organized notes for career, project, and learning tracking.</li>
@@ -732,7 +745,7 @@
         </div>
 
         <div class="panel panel-ai">
-          <h3 class="ai-heading">4.3 Daily AI Tasks</h3>
+          <h3 class="ai-heading">Daily AI Tasks</h3>
           <ul class="clean-list">
             <li><strong>Research:</strong> Gather and summarize market info and company backgrounds.</li>
             <li><strong>Planning:</strong> Keep track of priorities, daily to-dos, and career milestones.</li>
@@ -744,7 +757,7 @@
 
       <div class="panel panel-ai mt-2">
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
-          <h3 class="ai-heading" style="margin: 0;">4.4 Privacy & Next Steps</h3>
+          <h3 class="ai-heading" style="margin: 0;">Privacy & Next Steps</h3>
           <button class="blast-btn blast-ai" onclick="toggleReadout('jarvis-msg')">Run J.A.R.V.I.S. Diagnostics</button>
         </div>
         <p class="mt-1"><strong>Human Control:</strong> Final career choices, private details, and key approvals always stay with me.</p>
